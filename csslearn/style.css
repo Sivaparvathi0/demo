@@ -1,0 +1,40 @@
+*{
+    background-image:url("https://marketplace.canva.com/kOYQ4/MAFbfEkOYQ4/1/tl/canva-soft-and-dreamy-beige-floral-background%2C-copy-space-MAFbfEkOYQ4.jpg");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size:cover;
+}
+
+h1{
+    background-color: orange;
+    text-align:center;
+    color:white;
+    border-style: solid;
+    border-width:2px solid;
+    border-color:aqua;
+    border-top-style: dotted;
+    border-right-style: solid;
+    border-bottom-style: dotted;
+    border-left-style: solid;
+
+}
+h2{
+    text-align:center;
+    color:black;
+    border:5px solid black;
+    border-radius:10px;
+
+}
+.para{
+    text-align:center;
+    color:whitesmoke;
+    border:2px solid black;
+    border-radius:10px;
+}
+#para1{
+    background-color: lightblue;
+    text-align:center;
+    color:black;
+    border:2px solid red;
+    border-radius:10px;
+}
